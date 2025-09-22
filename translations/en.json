@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "CarLib – Find & book car workshop appointments",
+    "description": "CarLib: The easy way to find, book and manage vehicle service history."
+  },
+  "navigation": {
+    "features": "Features",
+    "how": "How it works",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": { "leading": "CarLib —", "highlight": "The digital platform for workshop bookings" },
+    "subtitle": "The easiest way to find and book workshop appointments and manage vehicle history.",
+    "cta": { "primary": "Learn more", "secondary": "Contact" },
+    "badges": { "secure": "Secure booking", "verified": "Verified workshops", "fast": "Fast confirmation" },
+    "form": {
+      "title": "Get early access",
+      "subtitle": "For customers and interested partners",
+      "role": { "placeholder": "I am ...", "customer": "Customer", "partner": "Workshop partner" },
+      "cta": "Notify me",
+      "privacy": "We respect privacy. No spam."
+    }
+  },
+  "features": {
+    "title": "At a glance",
+    "search": "Find workshops by location, specialization and availability",
+    "vehicle": "Store vehicle registration data: make, model, year, license plate",
+    "portal": "Partner portal for appointment management and customer chat"
+  },
+  "metrics": {
+    "m1": { "value": "60s", "label": "to book" },
+    "m2": { "value": "80%", "label": "complete vehicle data" },
+    "m3": { "value": "99%", "label": "no double-bookings" }
+  },
+  "customers": {
+    "title": "For customers",
+    "b1": "Quick search for free slots nearby",
+    "b2": "Add vehicle once, no more retyping",
+    "b3": "Reminders and transparent reviews"
+  },
+  "partners": {
+    "title": "For workshop partners",
+    "b1": "Less phone time, better utilization",
+    "b2": "All vehicle info upfront – fewer callbacks",
+    "b3": "Simple partner portal incl. chat"
+  },
+  "testimonials": {
+    "title": "What users and partners say",
+    "q1": "“Booked in two minutes – no phone queue.”",
+    "a1": "Lisa, driver",
+    "q2": "“Fewer questions, all data at hand. Saves time daily.”",
+    "a2": "M. Weber, workshop owner"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": "How much does CarLib cost?",
+    "a1": "Free for customers. Partners pay a commission or subscription depending on model.",
+    "q2": "Do I need online payments right away?",
+    "a2": "Not needed for the first release. Invoices can be uploaded manually.",
+    "q3": "How do you handle privacy?",
+    "a3": "Privacy by design: only necessary data, encryption at-rest & TLS in transit."
+  },
+  "how": {
+    "title": "How it works",
+    "step1": "Sign up and add your vehicle",
+    "step2": "Search workshops, pick a slot",
+    "step3": "Confirm booking and get reminders"
+  },
+  "cta": {
+    "title": "Interested in CarLib?",
+    "subtitle": "Let's talk – we can set up a quick demo.",
+    "button": "Get in touch"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact",
+      "subtitle": "Have questions about CarLib? Want to become a partner or request a demo? We'd love to hear from you."
+    },
+    "form": {
+      "title": "Send message",
+      "subtitle": "Fill out the form and we'll get back to you as soon as possible.",
+      "name": "Name *",
+      "email": "Email *",
+      "type": {
+        "placeholder": "Please select",
+        "customer": "Interested customer",
+        "partner": "Workshop partner",
+        "press": "Press/Media",
+        "other": "Other"
+      },
+      "subject": "Subject *",
+      "message": "Message *",
+      "privacy": "I have read the privacy policy and agree to the processing of my data. *",
+      "privacyLink": "Privacy policy",
+      "submit": "Send message"
+    },
+    "info": {
+      "title": "Direct contact",
+      "subtitle": "You can also reach us directly through these channels:",
+      "email": {
+        "title": "Email",
+        "description": "For general inquiries and support"
+      },
+      "partners": {
+        "title": "Partnerships",
+        "description": "For workshop partnerships"
+      },
+      "press": {
+        "title": "Press",
+        "description": "For media inquiries"
+      },
+      "response": {
+        "title": "Response times",
+        "general": "General inquiries:",
+        "generalTime": "24-48 hours",
+        "partners": "Partnerships:",
+        "partnersTime": "1-2 business days"
+      }
+    }
+  }
+}
+

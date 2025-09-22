@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "CarLib – Werkstatttermine einfach finden & buchen",
+    "description": "CarLib: Die einfache Art, Werkstatttermine zu finden, zu buchen und Fahrzeughistorien zu verwalten."
+  },
+  "navigation": {
+    "features": "Funktionen",
+    "how": "So funktioniert's",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": { "leading": "CarLib —", "highlight": "Die digitale Plattform für Werkstatttermine" },
+    "subtitle": "Die einfache Art, Werkstatttermine zu finden, zu buchen und Fahrzeughistorien zu verwalten.",
+    "cta": { "primary": "Mehr erfahren", "secondary": "Kontakt" },
+    "badges": { "secure": "Sichere Buchung", "verified": "Verifizierte Werkstätten", "fast": "Schnelle Bestätigung" },
+    "form": {
+      "title": "Frühen Zugang sichern",
+      "subtitle": "Für Kunden und interessierte Partner",
+      "role": { "placeholder": "Ich bin ...", "customer": "Kunde", "partner": "Werkstatt-Partner" },
+      "cta": "Benachrichtigt mich",
+      "privacy": "Wir respektieren Datenschutz. Kein Spam."
+    }
+  },
+  "features": {
+    "title": "Auf einen Blick",
+    "search": "Werkstätten nach Lage, Spezialisierung und Verfügbarkeit finden",
+    "vehicle": "Fahrzeugschein-Daten speichern: Marke, Modell, Baujahr, Kennzeichen",
+    "portal": "Partner-Portal für Terminverwaltung und Kundenkommunikation"
+  },
+  "metrics": {
+    "m1": { "value": "60s", "label": "Buchung in" },
+    "m2": { "value": "80%", "label": "vollständige Fahrzeugdaten" },
+    "m3": { "value": "99%", "label": "Termintreffer ohne Doppelbuchung" }
+  },
+  "customers": {
+    "title": "Für Kundinnen & Kunden",
+    "b1": "Schnelle Suche nach freien Slots in deiner Nähe",
+    "b2": "Einmal Fahrzeug anlegen, nie wieder Daten tippen",
+    "b3": "Erinnerungen und transparente Bewertungen"
+  },
+  "partners": {
+    "title": "Für Werkstatt-Partner",
+    "b1": "Weniger Telefonaufwand, bessere Auslastung",
+    "b2": "Alle Fahrzeuginfos zum Termin – weniger Rückfragen",
+    "b3": "Einfaches Partner-Portal inkl. Chat"
+  },
+  "testimonials": {
+    "title": "Was Nutzer und Partner sagen",
+    "q1": "„Termin in zwei Minuten gebucht – ohne Telefon-Warteschleife.“",
+    "a1": "Lisa, Fahrerin",
+    "q2": "„Weniger Rückfragen, alle Daten vorhanden. Spart täglich Zeit.“",
+    "a2": "M. Weber, Werkstattinhaber"
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "q1": "Was kostet CarLib?",
+    "a1": "Für Kundinnen/Kunden kostenlos. Partner zahlen je nach Modell Provision oder Abo.",
+    "q2": "Brauche ich sofort Online-Zahlung?",
+    "a2": "Im ersten Release nicht nötig. Rechnungen können manuell hochgeladen werden.",
+    "q3": "Wie läuft der Datenschutz?",
+    "a3": "Privacy by Design: nur nötige Daten, Verschlüsselung at-rest & TLS in Transit."
+  },
+  "how": {
+    "title": "So funktioniert's",
+    "step1": "Registrieren und Fahrzeug anlegen",
+    "step2": "Werkstatt suchen, Termin auswählen",
+    "step3": "Buchung bestätigen und Erinnerung erhalten"
+  },
+  "cta": {
+    "title": "Interesse an CarLib?",
+    "subtitle": "Lass uns sprechen – wir erstellen dir gerne eine Demo.",
+    "button": "Kontakt aufnehmen"
+  },
+  "contact": {
+    "hero": {
+      "title": "Kontakt",
+      "subtitle": "Hast du Fragen zu CarLib? Möchtest du Partner werden oder eine Demo anfragen? Wir freuen uns auf deine Nachricht."
+    },
+    "form": {
+      "title": "Nachricht senden",
+      "subtitle": "Fülle das Formular aus und wir melden uns schnellstmöglich bei dir.",
+      "name": "Name *",
+      "email": "E-Mail *",
+      "type": {
+        "placeholder": "Bitte wählen",
+        "customer": "Interessierte Kundin/Kunde",
+        "partner": "Werkstatt-Partner",
+        "press": "Presse/Medien",
+        "other": "Sonstiges"
+      },
+      "subject": "Betreff *",
+      "message": "Nachricht *",
+      "privacy": "Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zu. *",
+      "privacyLink": "Datenschutzerklärung",
+      "submit": "Nachricht senden"
+    },
+    "info": {
+      "title": "Direkter Kontakt",
+      "subtitle": "Du erreichst uns auch direkt über diese Kanäle:",
+      "email": {
+        "title": "E-Mail",
+        "description": "Für allgemeine Anfragen und Support"
+      },
+      "partners": {
+        "title": "Partnerschaften",
+        "description": "Für Werkstatt-Partnerschaften"
+      },
+      "press": {
+        "title": "Presse",
+        "description": "Für Medienanfragen"
+      },
+      "response": {
+        "title": "Antwortzeiten",
+        "general": "Allgemeine Anfragen:",
+        "generalTime": "24-48 Stunden",
+        "partners": "Partnerschaften:",
+        "partnersTime": "1-2 Werktage"
+      }
+    }
+  }
+}
+

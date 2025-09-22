@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">Kontakt - CarLib</title>
+    <meta name="description" data-i18n="meta.description" content="Kontaktiere das CarLib Team für Fragen, Demo-Anfragen oder Partnerschaften.">
+    <meta name="theme-color" content="#ff7a00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" style="text-decoration: none; color: inherit;">CarLib</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#features" data-i18n="navigation.features">Funktionen</a>
+                <a href="index.html#how" data-i18n="navigation.how">So funktioniert's</a>
+                <a href="contact.html" class="active" data-i18n="navigation.contact">Kontakt</a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de" onclick="changeLanguage('de')">DE</button>
+                <button class="lang-btn" data-lang="en" onclick="changeLanguage('en')">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact-hero">
+        <div class="container">
+            <h1 class="hero-title" data-i18n="contact.hero.title">Kontakt</h1>
+            <p class="hero-subtitle" data-i18n="contact.hero.subtitle">Hast du Fragen zu CarLib? Möchtest du Partner werden oder eine Demo anfragen? Wir freuen uns auf deine Nachricht.</p>
+        </div>
+    </main>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-card">
+                    <h2 class="form-title" data-i18n="contact.form.title">Nachricht senden</h2>
+                    <p class="form-subtitle" data-i18n="contact.form.subtitle">Fülle das Formular aus und wir melden uns schnellstmöglich bei dir.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name" data-i18n="contact.form.name">Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email" data-i18n="contact.form.email">E-Mail *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="type" data-i18n="contact.form.type">Ich bin *</label>
+                            <select id="type" name="type" class="form-select" required>
+                                <option value="" disabled selected data-i18n="contact.form.type.placeholder">Bitte wählen</option>
+                                <option value="customer" data-i18n="contact.form.type.customer">Interessierte Kundin/Kunde</option>
+                                <option value="partner" data-i18n="contact.form.type.partner">Werkstatt-Partner</option>
+                                <option value="press" data-i18n="contact.form.type.press">Presse/Medien</option>
+                                <option value="other" data-i18n="contact.form.type.other">Sonstiges</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="subject" data-i18n="contact.form.subject">Betreff *</label>
+                            <input type="text" id="subject" name="subject" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message" data-i18n="contact.form.message">Nachricht *</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" class="form-checkbox" required>
+                            <label for="privacy" class="checkbox-label" data-i18n="contact.form.privacy">
+                                Ich habe die <a href="#" data-i18n="contact.form.privacyLink">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu. *
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary form-submit" data-i18n="contact.form.submit">Nachricht senden</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-card">
+                    <h2 class="info-title" data-i18n="contact.info.title">Direkter Kontakt</h2>
+                    <p class="info-subtitle" data-i18n="contact.info.subtitle">Du erreichst uns auch direkt über diese Kanäle:</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-content">
+                                <h3 class="method-title" data-i18n="contact.info.email.title">E-Mail</h3>
+                                <p class="method-description" data-i18n="contact.info.email.description">Für allgemeine Anfragen und Support</p>
+                                <a href="mailto:hello@carlib.app" class="method-link">hello@carlib.app</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">🤝</div>
+                            <div class="method-content">
+                                <h3 class="method-title" data-i18n="contact.info.partners.title">Partnerschaften</h3>
+                                <p class="method-description" data-i18n="contact.info.partners.description">Für Werkstatt-Partnerschaften</p>
+                                <a href="mailto:partners@carlib.app" class="method-link">partners@carlib.app</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-content">
+                                <h3 class="method-title" data-i18n="contact.info.press.title">Presse</h3>
+                                <p class="method-description" data-i18n="contact.info.press.description">Für Medienanfragen</p>
+                                <a href="mailto:press@carlib.app" class="method-link">press@carlib.app</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="response-time">
+                        <h3 class="response-title" data-i18n="contact.info.response.title">Antwortzeiten</h3>
+                        <div class="response-item">
+                            <span class="response-label" data-i18n="contact.info.response.general">Allgemeine Anfragen:</span>
+                            <span class="response-value" data-i18n="contact.info.response.generalTime">24-48 Stunden</span>
+                        </div>
+                        <div class="response-item">
+                            <span class="response-label" data-i18n="contact.info.response.partners">Partnerschaften:</span>
+                            <span class="response-value" data-i18n="contact.info.response.partnersTime">1-2 Werktage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> CarLib</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Basic validation
+            if (!data.name || !data.email || !data.type || !data.subject || !data.message || !data.privacy) {
+                alert('Bitte fülle alle Pflichtfelder aus und akzeptiere die Datenschutzerklärung.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.email)) {
+                alert('Bitte gib eine gültige E-Mail-Adresse ein.');
+                return;
+            }
+            
+            // Show loading state
+            const submitBtn = this.querySelector('.form-submit');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<span class="btn-icon">⏳</span>Wird gesendet...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission (replace with actual endpoint)
+            setTimeout(() => {
+                // Reset form
+                this.reset();
+                
+                // Show success message
+                alert('Vielen Dank für deine Nachricht! Wir melden uns schnellstmöglich bei dir.');
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

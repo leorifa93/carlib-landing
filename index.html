@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">CarLib – Werkstatttermine einfach finden & buchen</title>
+    <meta name="description" data-i18n="meta.description" content="CarLib: Die einfache Art, Werkstatttermine zu finden, zu buchen und Fahrzeughistorien zu verwalten.">
+    <meta name="theme-color" content="#ff7a00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">CarLib</div>
+            <div class="nav-links">
+                <a href="#features" data-i18n="navigation.features">Funktionen</a>
+                <a href="#how" data-i18n="navigation.how">So funktioniert's</a>
+                <a href="contact.html" data-i18n="navigation.contact">Kontakt</a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de" onclick="changeLanguage('de')">DE</button>
+                <button class="lang-btn" data-lang="en" onclick="changeLanguage('en')">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h1 class="hero-title"><span data-i18n="hero.title.leading">CarLib —</span> <span class="accent" data-i18n="hero.title.highlight">Die digitale Plattform für Werkstatttermine</span></h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Die einfache Art, Werkstatttermine zu finden, zu buchen und Fahrzeughistorien zu verwalten.</p>
+                <div class="hero-actions">
+                    <a href="#features" class="btn btn-primary" data-i18n="hero.cta.primary">Mehr erfahren</a>
+                    <a href="contact.html" class="btn btn-outline" data-i18n="hero.cta.secondary">Kontakt</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge" data-i18n="hero.badges.secure">Sichere Buchung</div>
+                    <div class="badge" data-i18n="hero.badges.verified">Verifizierte Werkstätten</div>
+                    <div class="badge" data-i18n="hero.badges.fast">Schnelle Bestätigung</div>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="signup-card">
+                    <h3 data-i18n="hero.form.title">Frühen Zugang sichern</h3>
+                    <p class="muted" data-i18n="hero.form.subtitle">Für Kunden und interessierte Partner</p>
+                    <form class="early-form" onsubmit="event.preventDefault(); alert('Danke! Wir melden uns.');">
+                        <input type="email" required placeholder="E-Mail" class="input" aria-label="E-Mail">
+                        <select class="input" aria-label="Ich bin" required>
+                            <option value="" disabled selected data-i18n="hero.form.role.placeholder">Ich bin ...</option>
+                            <option value="customer" data-i18n="hero.form.role.customer">Kunde</option>
+                            <option value="partner" data-i18n="hero.form.role.partner">Werkstatt-Partner</option>
+                        </select>
+                        <button class="btn btn-primary" type="submit" data-i18n="hero.form.cta">Benachrichtigt mich</button>
+                    </form>
+                    <small class="muted" data-i18n="hero.form.privacy">Wir respektieren Datenschutz. Kein Spam.</small>
+                </div>
+            </div>
+        </div>
+        <div class="metrics">
+            <div class="metric"><span class="num"><span data-i18n="metrics.m1.value"><span>60s</span></span></span><span class="label" data-i18n="metrics.m1.label">Buchung in</span></div>
+            <div class="metric"><span class="num" data-i18n="metrics.m2.value">80%</span><span class="label" data-i18n="metrics.m2.label">vollständige Fahrzeugdaten</span></div>
+            <div class="metric"><span class="num" data-i18n="metrics.m3.value">99%</span><span class="label" data-i18n="metrics.m3.label">Termintreffer ohne Doppelbuchung</span></div>
+        </div>
+    </header>
+
+    <section id="features" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="features.title">Auf einen Blick</h2>
+            <ul class="feature-list">
+                <li data-i18n="features.search">Werkstätten nach Lage, Spezialisierung und Verfügbarkeit finden</li>
+                <li data-i18n="features.vehicle">Fahrzeugschein-Daten speichern: Marke, Modell, Baujahr, Kennzeichen</li>
+                <li data-i18n="features.portal">Partner-Portal für Terminverwaltung und Kundenkommunikation</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section alt split">
+        <div class="container split-grid">
+            <div class="card">
+                <h3 class="card-title" data-i18n="customers.title">Für Kundinnen & Kunden</h3>
+                <ul class="bullet">
+                    <li data-i18n="customers.b1">Schnelle Suche nach freien Slots in deiner Nähe</li>
+                    <li data-i18n="customers.b2">Einmal Fahrzeug anlegen, nie wieder Daten tippen</li>
+                    <li data-i18n="customers.b3">Erinnerungen und transparente Bewertungen</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3 class="card-title" data-i18n="partners.title">Für Werkstatt-Partner</h3>
+                <ul class="bullet">
+                    <li data-i18n="partners.b1">Weniger Telefonaufwand, bessere Auslastung</li>
+                    <li data-i18n="partners.b2">Alle Fahrzeuginfos zum Termin – weniger Rückfragen</li>
+                    <li data-i18n="partners.b3">Einfaches Partner-Portal inkl. Chat</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="testimonials.title">Was Nutzer und Partner sagen</h2>
+            <div class="testimonials">
+                <div class="quote">
+                    <p data-i18n="testimonials.q1">„Termin in zwei Minuten gebucht – ohne Telefon-Warteschleife.“</p>
+                    <span class="author" data-i18n="testimonials.a1">Lisa, Fahrerin</span>
+                </div>
+                <div class="quote">
+                    <p data-i18n="testimonials.q2">„Weniger Rückfragen, alle Daten vorhanden. Spart täglich Zeit.“</p>
+                    <span class="author" data-i18n="testimonials.a2">M. Weber, Werkstattinhaber</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq.title">Häufige Fragen</h2>
+            <div class="faq">
+                <details>
+                    <summary data-i18n="faq.q1">Was kostet CarLib?</summary>
+                    <p data-i18n="faq.a1">Für Kundinnen/Kunden kostenlos. Partner zahlen je nach Modell Provision oder Abo.</p>
+                </details>
+                <details>
+                    <summary data-i18n="faq.q2">Brauche ich sofort Online-Zahlung?</summary>
+                    <p data-i18n="faq.a2">Im ersten Release nicht nötig. Rechnungen können manuell hochgeladen werden.</p>
+                </details>
+                <details>
+                    <summary data-i18n="faq.q3">Wie läuft der Datenschutz?</summary>
+                    <p data-i18n="faq.a3">Privacy by Design: nur nötige Daten, Verschlüsselung at-rest & TLS in Transit.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="section alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="how.title">So funktioniert's</h2>
+            <div class="steps">
+                <div class="step"><span>1</span><p data-i18n="how.step1">Registrieren und Fahrzeug anlegen</p></div>
+                <div class="step"><span>2</span><p data-i18n="how.step2">Werkstatt suchen, Termin auswählen</p></div>
+                <div class="step"><span>3</span><p data-i18n="how.step3">Buchung bestätigen und Erinnerung erhalten</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta">
+        <div class="container">
+            <h2 class="cta-title" data-i18n="cta.title">Interesse an CarLib?</h2>
+            <p class="cta-subtitle" data-i18n="cta.subtitle">Lass uns sprechen – wir erstellen dir gerne eine Demo.</p>
+            <a href="contact.html" class="btn btn-invert" data-i18n="cta.button">Kontakt aufnehmen</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> CarLib</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
