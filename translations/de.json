@@ -85,7 +85,6 @@
         "placeholder": "Bitte wählen",
         "customer": "Interessierte Kundin/Kunde",
         "partner": "Werkstatt-Partner",
-        "press": "Presse/Medien",
         "other": "Sonstiges"
       },
       "subject": "Betreff *",
@@ -105,10 +104,6 @@
         "title": "Partnerschaften",
         "description": "Für Werkstatt-Partnerschaften"
       },
-      "press": {
-        "title": "Presse",
-        "description": "Für Medienanfragen"
-      },
       "response": {
         "title": "Antwortzeiten",
         "general": "Allgemeine Anfragen:",
@@ -117,6 +112,13 @@
         "partnersTime": "1-2 Werktage"
       }
     }
+  }
+  ,
+  "cookies": {
+    "message": "Wir verwenden Cookies für die Sprachauswahl und um die Website optimal zu gestalten.",
+    "learnMore": "Mehr erfahren",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen"
   }
 }
 

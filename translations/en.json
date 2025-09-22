@@ -85,7 +85,6 @@
         "placeholder": "Please select",
         "customer": "Interested customer",
         "partner": "Workshop partner",
-        "press": "Press/Media",
         "other": "Other"
       },
       "subject": "Subject *",
@@ -105,10 +104,6 @@
         "title": "Partnerships",
         "description": "For workshop partnerships"
       },
-      "press": {
-        "title": "Press",
-        "description": "For media inquiries"
-      },
       "response": {
         "title": "Response times",
         "general": "General inquiries:",
@@ -117,6 +112,13 @@
         "partnersTime": "1-2 business days"
       }
     }
+  }
+  ,
+  "cookies": {
+    "message": "We use cookies for language selection and to optimize the website.",
+    "learnMore": "Learn more",
+    "accept": "Accept",
+    "decline": "Decline"
   }
 }
 

@@ -17,10 +17,11 @@
             <div class="nav-brand">
                 <a href="index.html" style="text-decoration: none; color: inherit;">CarLib</a>
             </div>
+            <button class="mobile-menu-btn" aria-label="Menü" onclick="toggleMobileMenu()">☰</button>
             <div class="nav-links">
-                <a href="index.html#features" data-i18n="navigation.features">Funktionen</a>
-                <a href="index.html#how" data-i18n="navigation.how">So funktioniert's</a>
-                <a href="contact.html" class="active" data-i18n="navigation.contact">Kontakt</a>
+                <a class="nav-link" href="index.html#features" data-i18n="navigation.features">Funktionen</a>
+                <a class="nav-link" href="index.html#how" data-i18n="navigation.how">So funktioniert's</a>
+                <a class="nav-link active" href="contact.html" data-i18n="navigation.contact">Kontakt</a>
             </div>
             <div class="language-switcher">
                 <button class="lang-btn active" data-lang="de" onclick="changeLanguage('de')">DE</button>
@@ -60,7 +61,6 @@
                                 <option value="" disabled selected data-i18n="contact.form.type.placeholder">Bitte wählen</option>
                                 <option value="customer" data-i18n="contact.form.type.customer">Interessierte Kundin/Kunde</option>
                                 <option value="partner" data-i18n="contact.form.type.partner">Werkstatt-Partner</option>
-                                <option value="press" data-i18n="contact.form.type.press">Presse/Medien</option>
                                 <option value="other" data-i18n="contact.form.type.other">Sonstiges</option>
                             </select>
                         </div>
@@ -96,7 +96,7 @@
                             <div class="method-content">
                                 <h3 class="method-title" data-i18n="contact.info.email.title">E-Mail</h3>
                                 <p class="method-description" data-i18n="contact.info.email.description">Für allgemeine Anfragen und Support</p>
-                                <a href="mailto:hello@carlib.app" class="method-link">hello@carlib.app</a>
+                                <a href="mailto:support@carlib.de" class="method-link">support@carlib.de</a>
                             </div>
                         </div>
                         
@@ -105,18 +105,10 @@
                             <div class="method-content">
                                 <h3 class="method-title" data-i18n="contact.info.partners.title">Partnerschaften</h3>
                                 <p class="method-description" data-i18n="contact.info.partners.description">Für Werkstatt-Partnerschaften</p>
-                                <a href="mailto:partners@carlib.app" class="method-link">partners@carlib.app</a>
+                                <a href="mailto:partners@carlib.de" class="method-link">partners@carlib.de</a>
                             </div>
                         </div>
-                        
-                        <div class="contact-method">
-                            <div class="method-icon">📱</div>
-                            <div class="method-content">
-                                <h3 class="method-title" data-i18n="contact.info.press.title">Presse</h3>
-                                <p class="method-description" data-i18n="contact.info.press.description">Für Medienanfragen</p>
-                                <a href="mailto:press@carlib.app" class="method-link">press@carlib.app</a>
-                            </div>
-                        </div>
+
                     </div>
                     
                     <div class="response-time">
@@ -140,6 +132,19 @@
             <p>© <span id="year"></span> CarLib</p>
         </div>
     </footer>
+
+    <div class="cookie-banner" id="cookieBanner" style="display:none">
+        <div class="cookie-banner-content container">
+            <div class="cookie-banner-text">
+                <span data-i18n="cookies.message">Wir verwenden Cookies für die Sprachauswahl und um die Website optimal zu gestalten.</span>
+                <a href="contact.html" data-i18n="cookies.learnMore">Mehr erfahren</a>
+            </div>
+            <div class="cookie-banner-actions">
+                <button class="cookie-btn cookie-btn-decline" data-i18n="cookies.decline" onclick="declineCookies()">Ablehnen</button>
+                <button class="cookie-btn cookie-btn-accept" data-i18n="cookies.accept" onclick="acceptCookies()">Akzeptieren</button>
+            </div>
+        </div>
+    </div>
 
     <script src="i18n.js"></script>
     <script src="script.js"></script>
